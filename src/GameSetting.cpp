@@ -1,4 +1,5 @@
 #include "../includes/GameSetting.hpp"
+#include "GameSetting.hpp"
 
 GameSetting::GameSetting()
 {

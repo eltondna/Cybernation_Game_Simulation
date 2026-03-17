@@ -331,7 +331,7 @@ equipFeedbackToken(vector<stacks> & stkVector, vector<STACK_EFFECT> & fbTokenVec
 }
 
 
-void  OutputToJson(int & version, int & currentRound, GameSetting GameResource){
+void OutputToJson(int & version, int & currentRound, GameSetting GameResource){
     static nlohmann::json logArray = nlohmann::json::array();
     nlohmann::json jStruct;
     jStruct["version"]    = version;
@@ -354,7 +354,7 @@ void  OutputToJson(int & version, int & currentRound, GameSetting GameResource){
     };
 
     logArray.push_back(jStruct);
-
+    
     if (currentRound == GameResource.getRound()){
         ofstream jsonFile("visualization/visualization.json");
         if (jsonFile.is_open()){

@@ -89,10 +89,6 @@ public:
     static DISRUPTION_TYPE parseTypeString(const std::string& typeStr);
     static disruptionCard fromJson(const nlohmann::json& cardData);
 
-
-
-
-
 };
 
 // Disruption card manager class

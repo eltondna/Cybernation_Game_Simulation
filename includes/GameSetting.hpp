@@ -4,9 +4,11 @@
 #include "params.hpp"
 #include "stack.hpp"
 #include "disruptionCard.hpp"
+#include "phrase.hpp"
+#include "player.hpp"
 #include <vector>
 
-class GameSetting{
+class GameSetting {
     private:
         /* ! Feedback Token Pool */
         feedBackPool              pool;
@@ -19,7 +21,7 @@ class GameSetting{
         /* ! FeedBack Token Bag */
         std::vector<STACK_EFFECT> fbTokenVector;
         /* ! Disruption Card Manager */
-        disruptionCardManager      disruptionManager;
+        disruptionCardManager     disruptionManager;
     public:
         GameSetting();
         GameSetting(feedBackPool _pool, 
@@ -30,6 +32,7 @@ class GameSetting{
         ~GameSetting(){};
     
     public:
+
         bool                        updatePool(STACK_EFFECT token, bool extract);
         bool                        updateparams(CYBER_PARAMETER p, int val);
         void                        updateRound();
@@ -46,7 +49,7 @@ class GameSetting{
         void setRound(int _round){this->round = _round;};
         void setstkVector(std::vector<stacks> _stkVector){this->stkVector = _stkVector;};
         void setFbTokenVector(std::vector<STACK_EFFECT> _fbTokenVector){this->fbTokenVector = _fbTokenVector;};
-};
-
+        
+    };
 
 #endif
